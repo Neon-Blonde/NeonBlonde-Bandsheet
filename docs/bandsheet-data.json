@@ -10,7 +10,6 @@
     "THU 12-31-2026 @6PM \u2014 Leashless NYE, Ventura",
     "FRI 1-15-2027 @7PM \u2014 Private Party, Unbearable, Santa Barbara",
     "SUN 1-17-2027 @2PM \u2014 Leashless Brewing, Ventura",
-    "SUN 2-14-2027 @2PM \u2014 Leashless Brewing, Ventura",
     "SAT 3-13-2027 @6PM \u2014 Leashless Brewing, Ventura",
     "SUN 3-28-2027 @2PM \u2014 Leashless Brewing, Ventura",
     "FRI 4-16-2027 @6PM \u2014 Leashless Brewing, Ventura",
@@ -49,6 +48,7 @@
     "- SUN February 7",
     "- FRI February 12",
     "- SAT February 13",
+    "- SUN February 14",
     "- FRI February 26",
     "- SAT February 27",
     "- SUN February 28",
@@ -99,5 +99,5 @@
     "- SUN June 27"
   ],
   "cross_band_conflicts": [],
-  "updated": "December 01, 2026 @ 6:12 PM PT"
+  "updated": "December 02, 2026 @ 1:12 AM PT"
 }
