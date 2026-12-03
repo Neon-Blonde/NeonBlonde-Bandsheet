@@ -22,6 +22,7 @@
     "- Kyle: SUN 12-13-2026",
     "- Kyle: FRI 12-18-2026 to SUN 12-20-2026",
     "- Kyle: FRI 2-19-2027 to MON 2-22-2027",
+    "- Kyle: SAT 3-6-2027",
     "- Kyle: THU 5-27-2027",
     "- Mike: SAT 12-12-2026"
   ],
@@ -53,7 +54,6 @@
     "- SAT February 27",
     "- SUN February 28",
     "- FRI March 5",
-    "- SAT March 6",
     "- SUN March 7",
     "- FRI March 12",
     "- SUN March 14",
@@ -99,5 +99,5 @@
     "- SUN June 27"
   ],
   "cross_band_conflicts": [],
-  "updated": "December 02, 2026 @ 1:12 AM PT"
+  "updated": "December 02, 2026 @ 10:54 PM PT"
 }
