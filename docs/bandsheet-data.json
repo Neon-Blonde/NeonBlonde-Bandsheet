@@ -7,15 +7,17 @@
     "FRI 12-4-2026 @8:30PM \u2014 Private Party, Santa Barbara",
     "SAT 12-5-2026 @7PM \u2014 Parquee 1055, Santa Paula",
     "FRI 12-11-2026 @9PM \u2014 Unbearable, Santa Barbara",
-    "THU 12-31-2026 @6PM \u2014 Leashless NYE, Ventura",
+    "THU 12-31-2026 @6PM \u2014 Leashless Brewing, 585 E Thompson Blvd, Ventura, CA 93001",
     "FRI 1-15-2027 @7PM \u2014 Private Party, Unbearable, Santa Barbara",
-    "SUN 1-17-2027 @2PM \u2014 Leashless Brewing, Ventura",
-    "SAT 3-13-2027 @6PM \u2014 Leashless Brewing, Ventura",
-    "SUN 3-28-2027 @2PM \u2014 Leashless Brewing, Ventura",
-    "FRI 4-16-2027 @6PM \u2014 Leashless Brewing, Ventura",
-    "SAT 5-1-2027 @6PM \u2014 Leashless Brewing - Ventura",
-    "SUN 5-30-2027 @3PM \u2014 Leashless Brewing - Ventura",
-    "SAT 6-12-2027 @6PM \u2014 Leashless Brewing - Ventura"
+    "SUN 1-17-2027 @2PM \u2014 Leashless Brewing, 585 E Thompson Blvd, Ventura, CA 93001",
+    "SAT 2-27-2027 @9PM \u2014 Harry's Night Club & Beach Bar, 690 Cypress St, Pismo Beach, CA 93449",
+    "SAT 3-13-2027 @6PM \u2014 Leashless Brewing, 585 E Thompson Blvd, Ventura, CA 93001",
+    "SUN 3-28-2027 @2PM \u2014 Leashless Brewing, 585 E Thompson Blvd, Ventura, CA 93001",
+    "FRI 4-16-2027 @6PM \u2014 Leashless Brewing, 585 E Thompson Blvd, Ventura, CA 93001",
+    "SAT 4-24-2027 @9PM \u2014 Harry's Night Club & Beach Bar, 690 Cypress St, Pismo Beach, CA 93449",
+    "SAT 5-1-2027 @6PM \u2014 Leashless Brewing, 585 E Thompson Blvd, Ventura, CA 93001",
+    "SUN 5-30-2027 @3PM \u2014 Leashless Brewing, 585 E Thompson Blvd, Ventura, CA 93001",
+    "SAT 6-12-2027 @6PM \u2014 Leashless Brewing, 585 E Thompson Blvd, Ventura, CA 93001"
   ],
   "members_out": [
     "- Alfred: FRI 12-18-2026 to SUN 12-20-2026",
@@ -51,7 +53,6 @@
     "- SAT February 13",
     "- SUN February 14",
     "- FRI February 26",
-    "- SAT February 27",
     "- SUN February 28",
     "- FRI March 5",
     "- SUN March 7",
@@ -71,7 +72,6 @@
     "- SAT April 17",
     "- SUN April 18",
     "- FRI April 23",
-    "- SAT April 24",
     "- SUN April 25",
     "- FRI April 30",
     "- SUN May 2",
@@ -99,5 +99,5 @@
     "- SUN June 27"
   ],
   "cross_band_conflicts": [],
-  "updated": "December 03, 2026 @ 1:30 AM PT"
+  "updated": "December 03, 2026 @ 4:10 PM PT"
 }
