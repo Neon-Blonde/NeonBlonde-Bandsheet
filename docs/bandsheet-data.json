@@ -14,6 +14,7 @@
     "SAT 3-13-2027 @6PM \u2014 Leashless Brewing, 585 E Thompson Blvd, Ventura, CA 93001",
     "SUN 3-28-2027 @2PM \u2014 Leashless Brewing, 585 E Thompson Blvd, Ventura, CA 93001",
     "FRI 4-16-2027 @6PM \u2014 Leashless Brewing, 585 E Thompson Blvd, Ventura, CA 93001",
+    "SAT 4-17-2027 @9PM \u2014 Harry's Night Club & Beach Bar, 690 Cypress St, Pismo Beach, CA 93449",
     "SAT 4-24-2027 @9PM \u2014 Harry's Night Club & Beach Bar, 690 Cypress St, Pismo Beach, CA 93449",
     "SAT 5-1-2027 @6PM \u2014 Leashless Brewing, 585 E Thompson Blvd, Ventura, CA 93001",
     "SUN 5-30-2027 @3PM \u2014 Leashless Brewing, 585 E Thompson Blvd, Ventura, CA 93001",
@@ -67,7 +68,6 @@
     "- FRI April 9",
     "- SAT April 10",
     "- SUN April 11",
-    "- SAT April 17",
     "- SUN April 18",
     "- FRI April 23",
     "- SUN April 25",
@@ -97,5 +97,5 @@
     "- SUN June 27"
   ],
   "cross_band_conflicts": [],
-  "updated": "December 09, 2026 @ 12:44 AM PT"
+  "updated": "December 09, 2026 @ 4:02 AM PT"
 }
