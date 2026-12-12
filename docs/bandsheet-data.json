@@ -1,14 +1,14 @@
 {
   "this_week": [
-    "FRIDAY @9PM Unbearable, Santa Barbara",
     "MIKE OUT SATURDAY",
-    "KYLE OUT SUNDAY"
+    "KYLE OUT SUNDAY",
+    "KYLE OUT FRIDAY",
+    "ALFRED OUT FRIDAY"
   ],
   "booked_gigs": [
-    "FRI 12-11-2026 @9PM \u2014 Unbearable, Santa Barbara",
     "THU 12-31-2026 @6PM \u2014 Leashless Brewing, 585 E Thompson Blvd, Ventura, CA 93001",
     "FRI 1-8-2027 @8:30PM \u2014 Soho",
-    "FRI 1-15-2027 @7PM \u2014 Private Party, Unbearable, Santa Barbara",
+    "FRI 1-15-2027 @7PM \u2014 Private Party - Newcomer Party, Unbearable, Santa Barbara",
     "SUN 1-17-2027 @2PM \u2014 Leashless Brewing, 585 E Thompson Blvd, Ventura, CA 93001",
     "SAT 2-27-2027 @9PM \u2014 Harry's Night Club & Beach Bar, 690 Cypress St, Pismo Beach, CA 93449",
     "SAT 3-13-2027 @6PM \u2014 Leashless Brewing, 585 E Thompson Blvd, Ventura, CA 93001",
@@ -97,5 +97,5 @@
     "- SUN June 27"
   ],
   "cross_band_conflicts": [],
-  "updated": "December 11, 2026 @ 12:25 AM PT"
+  "updated": "December 12, 2026 @ 12:58 AM PT"
 }
