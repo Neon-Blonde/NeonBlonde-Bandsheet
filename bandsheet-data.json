@@ -1,6 +1,5 @@
 {
   "this_week": [
-    "MIKE OUT SATURDAY",
     "KYLE OUT SUNDAY",
     "KYLE OUT FRIDAY",
     "ALFRED OUT FRIDAY"
@@ -26,8 +25,7 @@
     "- Kyle: FRI 12-18-2026 to SUN 12-20-2026",
     "- Kyle: FRI 2-19-2027 to MON 2-22-2027",
     "- Kyle: SAT 3-6-2027",
-    "- Kyle: THU 5-27-2027",
-    "- Mike: SAT 12-12-2026"
+    "- Kyle: THU 5-27-2027"
   ],
   "free_weekends": [
     "- FRI December 25",
@@ -97,5 +95,5 @@
     "- SUN June 27"
   ],
   "cross_band_conflicts": [],
-  "updated": "December 12, 2026 @ 4:30 PM PT"
+  "updated": "December 13, 2026 @ 12:02 AM PT"
 }
