@@ -1,8 +1,5 @@
 {
-  "this_week": [
-    "KYLE OUT FRIDAY",
-    "ALFRED OUT FRIDAY"
-  ],
+  "this_week": [],
   "booked_gigs": [
     "THU 12-31-2026 @6PM \u2014 Leashless Brewing, 585 E Thompson Blvd, Ventura, CA 93001",
     "FRI 1-1-2027 @2PM \u2014 Tony's Pizza, 186 E Thompson Blvd, Ventura, CA 93001",
@@ -21,13 +18,13 @@
     "SAT 6-12-2027 @6PM \u2014 Leashless Brewing, 585 E Thompson Blvd, Ventura, CA 93001"
   ],
   "members_out": [
-    "- Alfred: FRI 12-18-2026 to SUN 12-20-2026",
-    "- Kyle: FRI 12-18-2026 to SUN 12-20-2026",
     "- Kyle: FRI 2-19-2027 to MON 2-22-2027",
     "- Kyle: SAT 3-6-2027",
     "- Kyle: THU 5-27-2027"
   ],
   "free_weekends": [
+    "- SAT December 19",
+    "- SUN December 20",
     "- FRI December 25",
     "- SAT December 26",
     "- SUN December 27",
@@ -93,5 +90,5 @@
     "- SUN June 27"
   ],
   "cross_band_conflicts": [],
-  "updated": "December 18, 2026 @ 8:37 PM PT"
+  "updated": "December 19, 2026 @ 2:18 AM PT"
 }
