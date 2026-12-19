@@ -1,10 +1,11 @@
 {
   "this_week": [
-    "ALFRED OUT FRIDAY",
-    "KYLE OUT FRIDAY"
+    "KYLE OUT FRIDAY",
+    "ALFRED OUT FRIDAY"
   ],
   "booked_gigs": [
     "THU 12-31-2026 @6PM \u2014 Leashless Brewing, 585 E Thompson Blvd, Ventura, CA 93001",
+    "FRI 1-1-2027 @2PM \u2014 Tony's Pizza, 186 E Thompson Blvd, Ventura, CA 93001",
     "FRI 1-8-2027 @8:30PM \u2014 Soho, Santa Barbara, CA\nUnited States",
     "FRI 1-15-2027 @7PM \u2014 Private Party - Newcomer Party, Unbearable, Santa Barbara",
     "SUN 1-17-2027 @2PM \u2014 Leashless Brewing, 585 E Thompson Blvd, Ventura, CA 93001",
@@ -30,7 +31,6 @@
     "- FRI December 25",
     "- SAT December 26",
     "- SUN December 27",
-    "- FRI January 1",
     "- SAT January 2",
     "- SUN January 3",
     "- SAT January 9",
@@ -93,5 +93,5 @@
     "- SUN June 27"
   ],
   "cross_band_conflicts": [],
-  "updated": "December 18, 2026 @ 4:00 PM PT"
+  "updated": "December 18, 2026 @ 8:37 PM PT"
 }
