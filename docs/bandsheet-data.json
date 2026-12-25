@@ -1,22 +1,22 @@
 {
   "this_week": [],
   "booked_gigs": [
-    "THU 12-31-2026 @6PM \u2014 Leashless Brewing, 585 E Thompson Blvd, Ventura, CA 93001",
-    "FRI 1-1-2027 @2PM \u2014 Tony's Pizza, 186 E Thompson Blvd, Ventura, CA 93001",
-    "FRI 1-8-2027 @8:30PM \u2014 Soho, Santa Barbara, CA\nUnited States",
-    "FRI 1-15-2027 @7PM \u2014 Private Party - Newcomer Party, Unbearable, Santa Barbara",
-    "SUN 1-17-2027 @2PM \u2014 Leashless Brewing, 585 E Thompson Blvd, Ventura, CA 93001",
-    "SUN 2-14-2027 @12PM \u2014 Leashless Brewing, 585 E Thompson Blvd, Ventura, CA 93001",
-    "SAT 2-27-2027 @9PM \u2014 Harry's Night Club & Beach Bar, 690 Cypress St, Pismo Beach, CA 93449",
-    "SAT 3-13-2027 @6PM \u2014 Leashless Brewing, 585 E Thompson Blvd, Ventura, CA 93001",
-    "SUN 3-28-2027 @2PM \u2014 Leashless Brewing, 585 E Thompson Blvd, Ventura, CA 93001",
-    "FRI 4-9-2027 @6PM \u2014 Leashless Brewing, 585 E Thompson Blvd, Ventura, CA 93001",
-    "FRI 4-16-2027 @9PM \u2014 The Sewer, 21 S Chestnut St, Ventura, CA 93001",
-    "SAT 4-17-2027 @9PM \u2014 Harry's Night Club & Beach Bar, 690 Cypress St, Pismo Beach, CA 93449",
-    "SAT 4-24-2027 @7PM \u2014 Private Party, 275 Walnut Drive, Ventura, CA",
-    "SAT 5-1-2027 @6PM \u2014 Leashless Brewing, 585 E Thompson Blvd, Ventura, CA 93001",
-    "SUN 5-30-2027 @3PM \u2014 Leashless Brewing, 585 E Thompson Blvd, Ventura, CA 93001",
-    "SAT 6-12-2027 @6PM \u2014 Leashless Brewing, 585 E Thompson Blvd, Ventura, CA 93001"
+    "THU 12-31-2026 @6PM \u2014 Leashless Brewing, Ventura, CA",
+    "FRI 1-1-2027 @2PM \u2014 Tony's Pizza, Ventura, CA",
+    "FRI 1-8-2027 @8:30PM \u2014 Soho, Santa Barbara, CA",
+    "FRI 1-15-2027 @7PM \u2014 Private Party - Newcomer Party, Santa Barbara",
+    "SUN 1-17-2027 @2PM \u2014 Leashless Brewing, Ventura, CA",
+    "SUN 2-14-2027 @12PM \u2014 Leashless Brewing, Ventura, CA",
+    "SAT 2-27-2027 @9PM \u2014 Harry's Night Club, Pismo Beach, CA",
+    "SAT 3-13-2027 @6PM \u2014 Leashless Brewing, Ventura, CA",
+    "SUN 3-28-2027 @2PM \u2014 Leashless Brewing, Ventura, CA",
+    "FRI 4-9-2027 @6PM \u2014 Leashless Brewing, Ventura, CA",
+    "FRI 4-16-2027 @9PM \u2014 The Sewer, Ventura, CA",
+    "SAT 4-17-2027 @9PM \u2014 Harry's Night Club, Pismo Beach, CA",
+    "SAT 4-24-2027 @7PM \u2014 Private Party, Ventura, CA",
+    "SAT 5-1-2027 @6PM \u2014 Leashless Brewing, Ventura, CA",
+    "SUN 5-30-2027 @3PM \u2014 Leashless Brewing, Ventura, CA",
+    "SAT 6-12-2027 @6PM \u2014 Leashless Brewing, Ventura, CA"
   ],
   "members_out": [
     "- Kyle: FRI 2-19-2027 to MON 2-22-2027",
@@ -88,5 +88,5 @@
     "- SUN June 27"
   ],
   "cross_band_conflicts": [],
-  "updated": "December 24, 2026 @ 6:58 AM PT"
+  "updated": "December 24, 2026 @ 4:18 PM PT"
 }

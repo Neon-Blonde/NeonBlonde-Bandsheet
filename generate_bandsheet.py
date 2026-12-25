@@ -7,6 +7,7 @@ Creates a receipt document in Google Drive showing what was generated.
 
 import json
 import os
+import re
 import sys
 import shutil
 import requests
@@ -100,6 +101,37 @@ def fetch_cross_band_conflicts(neon_events):
     return sorted(set(conflicts))
 
 
+COUNTRY_RE = re.compile(r"^(?:united\s+states(?:\s+of\s+america)?|usa|u\.s\.a\.|us)$", re.IGNORECASE)
+STATE_ZIP_RE = re.compile(r"^([A-Z]{2})(?:\s+\d{5}(?:-\d{4})?)?$", re.IGNORECASE)
+STREET_PREFIX_RE = re.compile(r"^\d+\s+")
+
+
+def sanitize_public_location(raw_location: str) -> str:
+    """Strip street addresses, ZIP codes, newlines, and country names to city-only (City, ST or City)."""
+    if not raw_location:
+        return ""
+    normalized = re.sub(r"\s*[\r\n]+\s*", ", ", raw_location).strip()
+    parts = [re.sub(r"\s+", " ", p).strip() for p in normalized.split(",") if p.strip()]
+    while parts and COUNTRY_RE.match(parts[-1]):
+        parts.pop()
+    if not parts:
+        return ""
+
+    # Standard "..., City, CA 93001" or "City, CA"
+    state_match = STATE_ZIP_RE.match(parts[-1])
+    if state_match and len(parts) >= 2:
+        state = state_match.group(1).upper()
+        city = parts[-2]
+        if not STREET_PREFIX_RE.match(city):
+            return f"{city}, {state}"
+
+    # Drop leading street-number segments and keep the city segment
+    non_street = [p for p in parts if not STREET_PREFIX_RE.match(p)]
+    if not non_street:
+        return ""
+    return non_street[-1]
+
+
 def parse_events(events):
     gigs = []
     member_outs = {}
@@ -115,7 +147,7 @@ def parse_events(events):
             member_outs[name].append((e["start_date"], e["end_date"]))
         else:
             venue = e["summary"]
-            city = e["location"]
+            city = sanitize_public_location(e["location"])
             # If location already contains the venue name, use it as-is
             if city and venue.lower() in city.lower():
                 display = city
