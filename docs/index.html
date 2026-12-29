@@ -762,23 +762,26 @@
             'January', 'February', 'March', 'April', 'May', 'June',
             'July', 'August', 'September', 'October', 'November', 'December'
         ];
+        const WEEKDAY_NAMES = ['SUN', 'MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT'];
 
         function parseOpenWeekendEntry(text) {
-            const match = text.match(/^-\s+[A-Z]{3}\s+([A-Za-z]+)\s+(\d{1,2})(?:\s+(\d{4}))?$/);
+            const match = text.match(/^-\s+([A-Z]{3})\s+([A-Za-z]+)\s+(\d{1,2})(?:\s+(\d{4}))?$/);
             if (!match) {
                 return null;
             }
 
-            const monthIndex = MONTH_NAMES.indexOf(match[1]);
+            const weekdayIndex = WEEKDAY_NAMES.indexOf(match[1]);
+            const monthIndex = MONTH_NAMES.indexOf(match[2]);
             if (monthIndex === -1) {
                 return null;
             }
 
             return {
+                weekdayIndex,
                 monthIndex,
-                monthName: match[1],
-                day: Number(match[2]),
-                year: match[3] ? Number(match[3]) : null,
+                monthName: match[2],
+                day: Number(match[3]),
+                year: match[4] ? Number(match[4]) : null,
             };
         }
 
@@ -790,9 +793,16 @@
             entries
                 .map(parseOpenWeekendEntry)
                 .filter(Boolean)
-                .forEach(({ monthIndex, monthName, day, year }) => {
+                .forEach(({ weekdayIndex, monthIndex, monthName, day, year }) => {
                     if (year !== null) {
                         currentYear = year;
+                    } else if (lastMonthIndex === null && weekdayIndex !== -1) {
+                        if (
+                            new Date(currentYear, monthIndex, day).getDay() !== weekdayIndex &&
+                            new Date(currentYear + 1, monthIndex, day).getDay() === weekdayIndex
+                        ) {
+                            currentYear += 1;
+                        }
                     } else if (lastMonthIndex !== null && monthIndex < lastMonthIndex) {
                         currentYear += 1;
                     }

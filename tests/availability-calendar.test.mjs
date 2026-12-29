@@ -57,6 +57,17 @@ assert.equal(JSON.stringify(rolloverMonths.map((month) => [month.label, month.ye
   ['May', 2027, 6],
 ]));
 
+const nextYearStartMonths = context.buildAvailabilityMonths([
+  '- SAT January 2',
+  '- FRI February 5',
+  '- SAT February 6',
+  '- SUN February 7',
+], 2026);
+assert.equal(JSON.stringify(nextYearStartMonths.map((month) => [month.label, month.year, month.firstWeekday, month.daysInMonth])), JSON.stringify([
+  ['January', 2027, 5, 31],
+  ['February', 2027, 1, 28],
+]));
+
 const memberGroups = context.buildMemberOutGroups([
   '- Alfred: SAT 5-23-2026',
   '- Alfred: SAT 6-27-2026 to THU 7-2-2026',
