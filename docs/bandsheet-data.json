@@ -23,6 +23,7 @@
     "SAT 6-12-2027 @6PM \u2014 Leashless Brewing, Ventura, CA"
   ],
   "members_out": [
+    "- Dave: SAT 1-9-2027",
     "- Kyle: FRI 2-19-2027 to MON 2-22-2027",
     "- Kyle: SAT 3-6-2027",
     "- Kyle: THU 5-27-2027"
@@ -30,7 +31,6 @@
   "free_weekends": [
     "- SAT January 2",
     "- SUN January 3",
-    "- SAT January 9",
     "- SUN January 10",
     "- SAT January 16",
     "- FRI January 22",
@@ -88,5 +88,5 @@
     "- SUN June 27"
   ],
   "cross_band_conflicts": [],
-  "updated": "December 30, 2026 @ 4:05 AM PT"
+  "updated": "December 30, 2026 @ 11:27 AM PT"
 }
